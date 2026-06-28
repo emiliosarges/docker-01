@@ -1,0 +1,48 @@
+# Dependências instaladas
+node_modules/
+
+# Arquivos gerados pelo build
+dist/
+dist-ssr/
+/src/static
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Arquivos de ambiente locais
+.env
+.env.local
+.env.*.local
+
+# Arquivo de exemplo deve ser versionado
+!.env.example
+
+# Cobertura de testes
+coverage/
+
+# Cache
+.vite/
+.cache/
+
+# IDEs e editores
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
